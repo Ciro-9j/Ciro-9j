@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Mouss 👋
 
-<!--
-**Ciro-9j/Ciro-9j** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+☁️ Cloud & DevOps Engineer | 📡 5G & Telecom Enthusiast
 
-Here are some ideas to get you started:
+I build and automate cloud infrastructure and explore how 5G networks run on
+cloud-native technology (Kubernetes, containers, CI/CD).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Tech I work with
+- **Cloud:** AWS · Azure · GCP
+- **DevOps:** Docker · Kubernetes · Terraform · Ansible · GitHub Actions
+- **5G / Telecom:** 5G Core (open5gs, free5GC) · UERANSIM · Network slicing · MEC
+- **Languages:** Python · Bash · YAML
+
+### 🚀 Current projects
+- 5G Core deployed on Kubernetes
+- Infrastructure as Code labs with Terraform
+- CI/CD pipelines with GitHub Actions
+
+### 📫 Contact
+m.boulhoufat@gmail.com
